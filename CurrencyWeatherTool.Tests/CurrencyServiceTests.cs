@@ -1,7 +1,6 @@
 ﻿
 using System.Net;
 using System.Text;
-using CurrencyWeatherTool;
 using Xunit;
 
 public class CurrencyServiceTests
